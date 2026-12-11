@@ -15,7 +15,7 @@ I'm **Akshat Mehra**, a Computer & Communication Engineering undergrad at **K. J
 | :--- | :--- | :--- | :--- |
 | [DuCO-Agent](https://github.com/LEJHANDARY/duco-agent) | Python, Google Gemini, Pydantic | Multi-modal agentic Coordination of Benefits system with deterministic INR math & PDF/audio deliverables | Featured |
 | [Sign Language Recognition & TTS](https://github.com/LEJHANDARY/sign-language-translator) | Python, Flask, OpenCV, MediaPipe, scikit-learn | Real-time 28-class finger-spelling translator (63-D hand landmarks + 15-frame stabilization + `pyttsx3` TTS) | 99.23% CV Acc |
-| **Grocery Store Billing System** | SQL, MySQL, 3NF | Normalized 3NF relational database with triggers, indexing & real-time billing/stock queries | DBMS |
+| [Semgrep AI Guardrail](https://github.com/LEJHANDARY/semgrep-ai-guardrail) | Python, Semgrep, Docker, Google Gemini | Shift-left SAST scanner + Gemini vulnerability analyzer with human-in-the-loop patch approval & re-scan | AppSec / AI |
 | [DevOps Exp5](https://github.com/LEJHANDARY/DevOps-Exp5-Task1) | Python, Git | Python automation & DevOps pipeline experiments | Lab |
 
 ---
