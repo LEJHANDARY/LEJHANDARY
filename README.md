@@ -1,4 +1,4 @@
-![Akshat Mehra Banner](./banner.png)
+![Akshat Mehra Banner](https://raw.githubusercontent.com/LEJHANDARY/LEJHANDARY/main/banner.png)
 
 ### Hi There! 👋
 
